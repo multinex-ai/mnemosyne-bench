@@ -1,0 +1,53 @@
+{
+  "runName": "mnemosyne-smoke",
+  "taskId": "cross-session-release-image",
+  "track": "fixture",
+  "condition": "stateless",
+  "repetition": 1,
+  "model": {
+    "name": "fixture-evaluator",
+    "provider": "internal",
+    "temperature": 0
+  },
+  "status": "failed",
+  "reason": "",
+  "startedAt": "2026-03-10T07:25:52.981Z",
+  "finishedAt": "2026-03-10T07:25:52.985Z",
+  "durationMs": 3,
+  "promptTokens": 36,
+  "packedTokens": 36,
+  "verifier": {
+    "matchedFacts": [],
+    "missingFacts": [
+      "ghcr.io/multinex-ai/multinex/munx-memorystack/gateway-deno:v2.1.0",
+      "Neo4j is not part of the current Mnemosyne runtime.",
+      "The active backends are Qdrant and FalkorDB."
+    ],
+    "forbiddenFacts": []
+  },
+  "retrieval": {
+    "liveMnemosyne": false,
+    "liveGraphiti": false,
+    "liveQdrant": false,
+    "langChainRerankUsed": false,
+    "sliceCount": 1,
+    "packedSliceCount": 1,
+    "promptTokens": 36,
+    "packedTokens": 36,
+    "sourceCounts": {
+      "prompt": 1
+    },
+    "notes": []
+  },
+  "payload": {
+    "answer": "No high-confidence recall available from the provided context.",
+    "artifacts": [],
+    "toolCalls": [
+      "prompt:prompt-5333f6099eb075bf"
+    ],
+    "metadata": {
+      "fixture": true,
+      "matchedFacts": []
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "benchmark": "mnemosyne-bench",
+  "generatedAt": "2026-03-10T07:25:53.737Z",
+  "artifacts": [
+    "artifacts/results/mnemosyne-smoke-fixture-mnemosyne_accelerated-cross-session-release-image-r1.json",
+    "artifacts/results/mnemosyne-smoke-fixture-mnemosyne_accelerated-manual-copy-regression-r1.json",
+    "artifacts/results/mnemosyne-smoke-fixture-mnemosyne_accelerated-protocol-tool-discipline-r1.json",
+    "artifacts/results/mnemosyne-smoke-fixture-mnemosyne_core-cross-session-release-image-r1.json",
+    "artifacts/results/mnemosyne-smoke-fixture-mnemosyne_core-manual-copy-regression-r1.json",
+    "artifacts/results/mnemosyne-smoke-fixture-mnemosyne_core-protocol-tool-discipline-r1.json",
+    "artifacts/results/mnemosyne-smoke-fixture-naive_memory-cross-session-release-image-r1.json",
+    "artifacts/results/mnemosyne-smoke-fixture-naive_memory-manual-copy-regression-r1.json",
+    "artifacts/results/mnemosyne-smoke-fixture-naive_memory-protocol-tool-discipline-r1.json",
+    "artifacts/results/mnemosyne-smoke-fixture-stateless-cross-session-release-image-r1.json",
+    "artifacts/results/mnemosyne-smoke-fixture-stateless-manual-copy-regression-r1.json",
+    "artifacts/results/mnemosyne-smoke-fixture-stateless-protocol-tool-discipline-r1.json"
+  ],
+  "summary": {
+    "fixture:mnemosyne_accelerated": {
+      "runs": 3,
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "avgDurationMs": 50,
+      "avgPackedTokens": 150
+    },
+    "fixture:mnemosyne_core": {
+      "runs": 3,
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "avgDurationMs": 29,
+      "avgPackedTokens": 150
+    },
+    "fixture:naive_memory": {
+      "runs": 3,
+      "passed": 0,
+      "failed": 3,
+      "skipped": 0,
+      "avgDurationMs": 0,
+      "avgPackedTokens": 61
+    },
+    "fixture:stateless": {
+      "runs": 3,
+      "passed": 0,
+      "failed": 3,
+      "skipped": 0,
+      "avgDurationMs": 1,
+      "avgPackedTokens": 37
+    }
+  },
+  "reproducibility": {
+    "resultCount": 12,
+    "tracks": [
+      "fixture"
+    ],
+    "conditions": [
+      "mnemosyne_accelerated",
+      "mnemosyne_core",
+      "naive_memory",
+      "stateless"
+    ],
+    "models": [
+      "internal:fixture-evaluator"
+    ]
+  }
+}
